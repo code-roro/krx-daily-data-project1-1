@@ -1,11 +1,11 @@
 {
   "mode": "daily",
-  "status": "success",
-  "message": "이미 최신 상태(20261209)",
-  "target_date": null,
+  "status": "failed",
+  "message": "20261210 KOSPI,KOSDAQ 수집 오류 (fetch_log 참고)",
+  "target_date": "20261210",
   "latest_date": "20261209",
   "stored_days": 200,
   "rows_written": 0,
-  "attempts": 1,
-  "finished_at_kst": "2026-12-10 20:31:31"
+  "attempts": 4,
+  "finished_at_kst": "2026-12-11 08:35:47"
 }
