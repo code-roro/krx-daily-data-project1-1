@@ -1,11 +1,11 @@
 {
   "mode": "daily",
-  "status": "success",
-  "message": "이미 최신 상태(20261221)",
-  "target_date": null,
-  "latest_date": "20261221",
-  "stored_days": 200,
-  "rows_written": 0,
+  "status": "failed",
+  "message": "TursoError: SQLite error: disk I/O error",
+  "target_date": "20261222",
+  "latest_date": "20261222",
+  "stored_days": 201,
+  "rows_written": 828,
   "attempts": 1,
-  "finished_at_kst": "2026-12-22 13:09:17"
+  "finished_at_kst": "2026-12-23 08:13:06"
 }
