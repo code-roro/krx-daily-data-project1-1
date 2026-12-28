@@ -1,11 +1,11 @@
 {
   "mode": "daily",
   "status": "success",
-  "message": "새로 적재할 거래일 없음(휴장일)",
-  "target_date": null,
-  "latest_date": "20261224",
+  "message": "20261228 적재 완료",
+  "target_date": "20261228",
+  "latest_date": "20261228",
   "stored_days": 200,
-  "rows_written": 0,
+  "rows_written": 2599,
   "attempts": 1,
-  "finished_at_kst": "2026-12-28 12:15:34"
+  "finished_at_kst": "2026-12-29 08:14:13"
 }
