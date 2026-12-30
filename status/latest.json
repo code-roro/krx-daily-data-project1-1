@@ -1,11 +1,11 @@
 {
   "mode": "daily",
   "status": "success",
-  "message": "이미 최신 상태(20261229)",
-  "target_date": null,
-  "latest_date": "20261229",
+  "message": "20261230 적재 완료",
+  "target_date": "20261230",
+  "latest_date": "20261230",
   "stored_days": 200,
-  "rows_written": 0,
+  "rows_written": 2599,
   "attempts": 1,
-  "finished_at_kst": "2026-12-30 12:42:48"
+  "finished_at_kst": "2026-12-31 08:53:48"
 }
